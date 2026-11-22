@@ -1,6 +1,11 @@
-[workspace]
-members = [
-    "common",
-    "backend",
-]
-resolver = "2"
+[package]
+name = "bowling-tracker"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gpui-kit = { version = "0.10.0", features = ["gpui-fast"] }
+jiff = { version = "0.2", features = ["serde"] }
+rusqlite = { version = "0.43.0", features = ["bundled", "jiff", "uuid"] }
+serde = { version = "1.0.229", features = ["derive"] }
+uuid = { version = "1.29.3", features = ["serde", "v7"] }

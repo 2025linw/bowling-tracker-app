@@ -10,5 +10,5 @@
 # MacOS Files
 **/.DS_Store
 
-# Compilation targets (TODO: remove after refactor)
+# Compilation targets
 /target
