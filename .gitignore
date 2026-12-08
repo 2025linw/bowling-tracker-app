@@ -12,3 +12,8 @@
 
 # Compilation targets (TODO: remove after refactor)
 /target
+
+# Node dependencies
+node_modules
+.next
+next-env.d.ts
